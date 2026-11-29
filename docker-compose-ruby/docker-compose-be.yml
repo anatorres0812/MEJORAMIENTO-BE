@@ -1,0 +1,44 @@
+# ── USO LOCAL (Windows/Mac con Docker Desktop) ───────────────────────────────
+# Crear red primero (solo la primera vez):
+#   docker network create my-network
+#
+# LEVANTAR BASE DE DATOS:
+#   docker compose -f docker-compose-ruby/docker-compose-db.yml up -d
+#
+# LEVANTAR BACKEND:
+#   docker compose -f docker-compose-ruby/docker-compose-be.yml up -d
+#
+# DETENER BACKEND:
+#   docker compose -f docker-compose-ruby/docker-compose-be.yml down
+# ─────────────────────────────────────────────────────────────────────────────
+#
+# ── PARA SERVIDOR AWS ────────────────────────────────────────────────────────
+# Cambiar los siguientes valores:
+#
+#   SERVER_URL  → http://<IP-PUBLICA>:8080
+#   DB_HOST     → <IP-PRIVADA de la instancia SQL Server>
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+  backend:
+    image: ruby08/estudiante-sqlserver:1.1
+    container_name: estudiante-sqlserver
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      SERVER_URL: "http://localhost:8080"
+      SPRING_PROFILES_ACTIVE: "prod"
+      DB_HOST: "sqlserver"
+      DB_NAME: "BD_Gestion_Academica"
+      DB_USERNAME: "${DB_USERNAME}"
+      DB_PASSWORD: "${DB_PASSWORD}"
+      SPRING_SQL_INIT_MODE: "never"
+    networks:
+      - my-network
+    restart: unless-stopped
+
+networks:
+  my-network:
+    name: my-network
+    external: true

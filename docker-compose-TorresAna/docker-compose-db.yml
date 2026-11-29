@@ -1,0 +1,35 @@
+
+# BASE DE DATOS - SQL SERVER 2022
+# Puerto: 1433
+# Base de datos: GestionAcademica
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver-TorresAna
+
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: "Express"
+      MSSQL_SA_PASSWORD: "${MSSQL_SA_PASSWORD}"
+
+    ports:
+      - "1433:1433"
+
+    volumes:
+      - TorresAna_sqlserver_data_v2:/var/opt/mssql
+
+    networks:
+      - my-network
+
+    restart: unless-stopped
+
+volumes:
+  TorresAna_sqlserver_data_v2:
+    external: true
+    name: docker-compose-torresana_TorresAna_sqlserver_data_v2
+
+networks:
+  my-network:
+    external: true
+    name: my-network

@@ -1,0 +1,12 @@
+Configuración local (no incluir contraseñas en el repositorio):
+
+export DB_USERNAME=sa
+export DB_PASSWORD='TU_CONTRASENA_SQL_SERVER'
+export DB_HOST=localhost
+export DB_PORT=1433
+export DB_NAME=GestionAcademica
+export PORT=8080
+export SPRING_PROFILES_ACTIVE=dev
+
+Luego: ./mvnw spring-boot:run
+Angular se mantiene en puerto 4200.

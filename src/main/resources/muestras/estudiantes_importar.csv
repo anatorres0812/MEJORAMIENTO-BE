@@ -1,0 +1,11 @@
+codigoEstudiante,tipoDocumento,numeroDocumento,nombres,apellidos,fechaNacimiento,genero,nombreApoderado,telefonoApoderado,relacionApoderado,nivelEducativo,gradoId,seccionId
+EST-IMP-001,DNI,74100001,Carlos Andres,Ramirez Torres,2008-03-15,M,Pedro Ramirez,987000001,Padre,SECUNDARIA,,
+EST-IMP-002,DNI,74100002,Maria Jose,Flores Quispe,2009-07-22,F,Ana Quispe,987000002,Madre,SECUNDARIA,,
+EST-IMP-003,DNI,74100003,Luis Alberto,Gutierrez Vega,2008-11-05,M,Jorge Gutierrez,987000003,Padre,SECUNDARIA,,
+EST-IMP-004,DNI,74100004,Sofia Elena,Mendoza Paz,2010-01-30,F,Carmen Paz,987000004,Madre,PRIMARIA,,
+EST-IMP-005,DNI,74100005,Diego Fabian,Castro Leon,2009-05-18,M,Roberto Castro,987000005,Padre,PRIMARIA,,
+EST-IMP-006,DNI,74100006,Valeria Andrea,Huanca Ramos,2011-08-12,F,Rosa Ramos,987000006,Madre,PRIMARIA,,
+EST-IMP-007,DNI,74100007,Sebastian Ivan,Torres Choque,2007-12-03,M,Ivan Torres,987000007,Padre,SECUNDARIA,,
+EST-IMP-008,DNI,74100008,Camila Fernanda,Vargas Soto,2010-04-25,F,Elena Soto,987000008,Madre,PRIMARIA,,
+EST-IMP-009,DNI,74100009,Rodrigo Daniel,Condo Mamani,2008-09-14,M,Daniel Condo,987000009,Padre,SECUNDARIA,,
+EST-IMP-010,DNI,74100010,Alejandra Paola,Rios Huanca,2009-02-28,F,Gloria Huanca,987000010,Madre,SECUNDARIA,,

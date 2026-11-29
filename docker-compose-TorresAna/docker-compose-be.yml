@@ -1,0 +1,33 @@
+
+# BACKEND - SPRING BOOT
+# Puerto: 8080
+# Base de datos: GestionAcademica
+
+services:
+  backend:
+    image: torresana-backend:1.0
+    container_name: TorresAna-backend
+
+    ports:
+      - "8080:8080"
+
+    environment:
+      SPRING_PROFILES_ACTIVE: "prod"
+      PORT: "8080"
+
+      DB_HOST: "sqlserver-TorresAna"
+      DB_NAME: "GestionAcademica"
+      DB_USERNAME: "${DB_USERNAME}"
+      DB_PASSWORD: "${DB_PASSWORD}"
+
+      SERVER_URL: "http://localhost:8080"
+
+    networks:
+      - my-network
+
+    restart: unless-stopped
+
+networks:
+  my-network:
+    external: true
+    name: my-network
